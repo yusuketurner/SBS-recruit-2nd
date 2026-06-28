@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>エントリー｜山陰物流サービス 採用</title>
+<meta name="description" content="SBS山陰の採用エントリーフォーム。ドライバー・倉庫・事務の各職種を募集中。未経験歓迎、まずはお気軽にご応募ください。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/sub.css">
+
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="index.html">
+    <span class="logo">SBS</span>
+    <span>山陰物流サービス<span class="sub">RECRUIT</span></span>
+  </a>
+  <nav class="nav">
+    <a href="interview.html" data-p="interview">社員インタビュー</a>
+    <a href="career.html" data-p="career">キャリア形成</a>
+    <a href="work-style.html" data-p="work-style">働き方・福利厚生</a>
+    <a href="numbers.html" data-p="numbers">数字で見る</a>
+    <a href="requirements.html" data-p="requirements">募集要項</a>
+    <a class="nav-cta" href="entry.html">エントリー</a>
+  </nav>
+  <button class="burger" aria-label="メニュー"><span></span><span></span><span></span></button>
+</header>
+<nav class="mobile-nav">
+  <a href="interview.html"><span class="n">01</span>社員インタビュー</a>
+  <a href="career.html"><span class="n">02</span>キャリア形成</a>
+  <a href="work-style.html"><span class="n">03</span>働き方・福利厚生</a>
+  <a href="numbers.html"><span class="n">04</span>数字で見る</a>
+  <a href="requirements.html"><span class="n">05</span>募集要項</a>
+  <a class="m-cta" href="entry.html">エントリーする →</a>
+</nav>
+
+
+<section class="page-hero" style="min-height:42vh">
+  <img src="assets/img/mens-interview.jpeg" alt="">
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">HOME</a> &nbsp;/&nbsp; ENTRY</p>
+    <span class="latin">ENTRY</span>
+    <h1>エントリー</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap entry-grid">
+    <div class="entry-side reveal">
+      <h2>はじめの一歩を、<br><span class="em">ここから。</span></h2>
+      <p>必要事項をご記入のうえ、送信してください。担当者より3営業日以内にご連絡いたします。「まず話を聞いてみたい」だけのご応募も歓迎です。</p>
+      <div class="contact">
+        <div class="lab">お電話でのご応募・お問い合わせ</div>
+        <div class="ph">0852-67-5566</div>
+        <div class="lab" style="margin-top:6px">受付時間 平日 9:00〜18:00</div>
+      </div>
+    </div>
+
+    <form class="entry-form reveal d1" id="entryForm" novalidate>
+      <div class="field">
+        <label>お名前 <span class="req">必須</span></label>
+        <input type="text" name="name" required placeholder="山陰 太郎">
+      </div>
+      <div class="field two">
+        <div class="sub"><label>フリガナ</label><input type="text" name="kana" placeholder="サンイン タロウ"></div>
+        <div class="sub"><label>年齢</label><input type="number" name="age" min="16" max="80" placeholder="例：35"></div>
+      </div>
+      <div class="field two">
+        <div class="sub"><label>メールアドレス <span class="req">必須</span></label><input type="email" name="email" required placeholder="example@mail.com"></div>
+        <div class="sub"><label>電話番号 <span class="req">必須</span></label><input type="tel" name="tel" required placeholder="090-0000-0000"></div>
+      </div>
+      <div class="field">
+        <label>希望職種 <span class="req">必須</span></label>
+        <select name="position" required>
+          <option value="">選択してください</option>
+          <option>ドライバー職</option>
+          <option>倉庫・流通加工</option>
+          <option>事務・運行管理</option>
+          <option>まだ決めていない / 相談したい</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>運転免許・資格（任意）</label>
+        <input type="text" name="license" placeholder="例：普通自動車免許、フォークリフト">
+      </div>
+      <div class="field">
+        <label>志望動機・メッセージ（任意）</label>
+        <textarea name="message" placeholder="挑戦してみたいこと、聞いてみたいことなど、自由にご記入ください。"></textarea>
+      </div>
+      <label class="consent">
+        <input type="checkbox" name="agree" required>
+        <span><a href="https://www.sbs-sanin.co.jp/pages/4/" style="color:var(--navy);text-decoration:underline">個人情報保護方針</a>に同意のうえ送信します。</span>
+      </label>
+      <button type="submit" class="btn btn-primary lg" style="width:100%;justify-content:center">エントリーを送信する <span class="arr">→</span></button>
+      <p class="form-note">※本フォームはデモです。実際の送信は行われません。お急ぎの方はお電話でご応募ください。</p>
+      <div class="form-msg" id="formMsg">エントリーありがとうございます。担当者よりご連絡いたします。（デモ表示）</div>
+    </form>
+  </div>
+</section>
+
+<script>
+document.getElementById('entryForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  if(!this.checkValidity()){this.reportValidity();return;}
+  document.getElementById('formMsg').classList.add('show');
+  this.querySelector('button[type=submit]').textContent='送信完了';
+  document.getElementById('formMsg').scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+
+<section class="cta-strip">
+  <div class="wrap cta-inner">
+    <h2 class="display">あなたの挑戦を、<br><span class="em">ここから。</span></h2>
+    <a class="btn btn-primary lg" href="entry.html">エントリーする <span class="arr">→</span></a>
+  </div>
+</section>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="logo">SBS</span>
+        <p>株式会社山陰物流サービス<br>〒699-0109 島根県松江市東出雲町錦浜583-19<br>TEL：0852-67-5566 ／ FAX：0852-67-3300</p>
+      </div>
+      <div class="foot-col">
+        <h4>RECRUIT</h4>
+        <a href="interview.html">社員インタビュー</a>
+        <a href="career.html">キャリア形成</a>
+        <a href="work-style.html">働き方・福利厚生</a>
+        <a href="numbers.html">数字で見る</a>
+        <a href="requirements.html">募集要項</a>
+      </div>
+      <div class="foot-col">
+        <h4>COMPANY</h4>
+        <a href="https://www.sbs-sanin.co.jp/">コーポレートサイト</a>
+        <a href="https://www.sbs-sanin.co.jp/pages/2/">会社概要</a>
+        <a href="https://www.sbs-sanin.co.jp/pages/6/">業務内容</a>
+        <a href="entry.html">エントリーフォーム</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 株式会社山陰物流サービス All Rights Reserved.</span>
+      <div class="foot-sns">
+        <a href="https://youtu.be/UXYWXRABdm8" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.5a3 3 0 0 0-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 0 0 1 7.5 31 31 0 0 0 .6 12 31 31 0 0 0 1 16.5a3 3 0 0 0 2.1 2.1C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.4 12 31 31 0 0 0 23 7.5ZM9.8 15.3V8.7l5.7 3.3Z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 3.5A6.3 6.3 0 1 0 18.3 12 6.3 6.3 0 0 0 12 5.7Zm0 10.4A4.1 4.1 0 1 1 16.1 12 4.1 4.1 0 0 1 12 16.1Zm6.5-10.6a1.5 1.5 0 1 0 1.5 1.5 1.5 1.5 0 0 0-1.5-1.5Z"/></svg></a>
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.3 8.3L23 22h-6.6l-5.2-6.8L5.3 22H2l7.8-8.9L1.5 2h6.8l4.7 6.2Zm-1.2 18h1.8L7.4 4H5.5Z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
